@@ -348,4 +348,4 @@ export const teaching = [
 // 13. LAST UPDATED
 // ============================================================
 
-export const lastUpdated = "October 2026";
+export const lastUpdated = "Dec. 2026";
