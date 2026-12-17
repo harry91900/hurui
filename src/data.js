@@ -329,7 +329,7 @@ export const teaching = [
 
     desc: "Textbook: Engineering Mathematics: Linear Algebra (7th Edition), compiled by the School of Mathematical Sciences, Tongji University. Course topics include determinants, matrices and matrix operations, elementary transformations and systems of linear equations. | 教材：《工程数学 线性代数》（第七版），同济大学数学科学学院编。课程内容包括行列式、矩阵及其运算、矩阵初等变换与线性方程组。",
 
-    role: "Lecturer, Yunnan Minzu University | 云南民族大学讲师 · 48 Class Periods (45 minutes per period) | 48学时（每学时45分钟）",
+    role: "48 Class Periods (45 minutes per period) | 48学时（每学时45分钟）",
 
     date: "Aug. 2026–Present",
   },
@@ -338,7 +338,7 @@ export const teaching = [
 
     desc: "Textbook: Probability Theory and Mathematical Statistics (5th Edition), by Zhou Sheng, Shiqian Xie, and Chengyi Pan of Zhejiang University. Course topics include conditional probability and independence, random variables and their distributions, expectation and variance, the law of large numbers and the central limit theorem, sampling distributions, parameter estimation, and hypothesis testing. | 教材：《概率论与数理统计》（第五版），浙江大学盛骤、谢式千、潘承毅编。课程内容包括条件概率与独立性、随机变量及其分布、数学期望与方差、大数定律与中心极限定理、抽样分布、参数估计及假设检验。",
 
-    role: "Lecturer, Yunnan Minzu University | 云南民族大学讲师 · 68 Class Periods (45 minutes per period) | 68学时（每学时45分钟）",
+    role: "68 Class Periods (45 minutes per period) | 68学时（每学时45分钟）",
 
     date: "Mar. 2027",
   },
