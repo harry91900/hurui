@@ -331,7 +331,7 @@ export const teaching = [
 
     role: "Lecturer, Yunnan Minzu University | 云南民族大学讲师 · 48 Class Periods (45 minutes per period) | 48学时（每学时45分钟）",
 
-    date: "Aug 2026–Present",
+    date: "Aug. 2026–Present",
   },
   {
     org: "Probability Theory and Mathematical Statistics / 概率论与数理统计",
@@ -340,7 +340,7 @@ export const teaching = [
 
     role: "Lecturer, Yunnan Minzu University | 云南民族大学讲师 · 68 Class Periods (45 minutes per period) | 68学时（每学时45分钟）",
 
-    date: "",
+    date: "Mar. 2027",
   },
 ];
 
