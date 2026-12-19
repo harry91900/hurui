@@ -34,40 +34,31 @@ export const site = {
   // ── SEO and social cards ────────────────────────────────────────────────
   // One or two sentences for search results. Say who you are and what you
   // work on — this is what Google and, increasingly, LLMs quote back.
+
   description:
-    "Jane Doe is a Ph.D. student in Economics at Northfield University, " +
-    "working on market design, computational social science and " +
-    "text-as-data methods.",
+    "Rui Hu is a lecturer at Yunnan Minzu University. His research focuses on mathematical biology, infectious disease dynamics, and scientific machine learning.",
 
-  // Shorter line for link previews (WeChat, X, LinkedIn, Slack).
   socialDescription:
-    "Ph.D. student in Economics at Northfield University. Market design, " +
-    "computational social science, text-as-data.",
+    "Rui Hu | Lecturer at Yunnan Minzu University | Mathematical biology, epidemic modelling, and scientific machine learning.",
 
-  // ── Structured data (schema.org Person) ─────────────────────────────────
-  // Lets search engines and AI assistants state plainly who you are, where you
-  // are, and what you work on. Everything else in the JSON-LD block is derived
-  // from src/data.js.
   seo: {
-    jobTitle: "Ph.D. Student in Economics",
-    // Your current institution. `sameAs` should be its official homepage.
+    jobTitle: "Lecturer in Mathematical Biology",
     affiliation: {
-      name: "Northfield University",
-      sameAs: "https://example.edu/",
+      name: "Yunnan Minzu University",
+      sameAs: "https://www.ymu.edu.cn/",
     },
-    // Where you are based. Optional — delete the block to leave it out.
-    // `country` is a two-letter ISO code.
-    location: { locality: "Northfield", country: "US" },
-    // Research keywords, ordered from most to least central.
+    location: { locality: "Kunming", country: "CN" },
     knowsAbout: [
-      "Economics",
-      "Market Design",
-      "Computational Social Science",
-      "Text as Data",
-      "Natural Language Processing",
+      "Mathematical Biology",
+      "Infectious Disease Dynamics",
+      "Fractional-Order Epidemic Modelling",
+      "Respiratory Pathogen Surveillance",
+      "Epidemic Forecasting",
+      "Physics-Informed Machine Learning",
+      "Inverse Problems and Parameter Identifiability",
     ],
   },
-
+  
   // ── Crawlers ────────────────────────────────────────────────────────────
   // Generates public-facing robots.txt. Academic pages usually *want* to be
   // indexed and quoted, so both default to true. Set `aiCrawlers` to false to
